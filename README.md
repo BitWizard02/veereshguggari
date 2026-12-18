@@ -35,7 +35,3 @@ python3 -m http.server 8080
 ```
 
 Then visit `http://localhost:8080`.
-
-## Deployment
-
-Upload the entire `veeresh-embedded-portfolio/` folder to **GitHub Pages**, **Netlify**, **Vercel**, or **Cloudflare Pages**—no build step is required.
